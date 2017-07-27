@@ -2,9 +2,31 @@ Welcome to the dskalyzer wiki!
 
 # Getting Started
 
-Ingest disks into the database: -
+Ingest your disk collection, so dskalyzer can report on them:
 
 ```
-dskalyzer -ingest "Disk file or directory path"
+dskalyzer -ingest C:\Users\myname\LotsOfDisks
 ```
 
+Find Whole Disk duplicates:
+
+```
+dskalyzer -whole-dupes 
+```
+
+Find Active Sectors duplicates (inactive sectors can be different):
+
+```
+dskalyzer -as-dupes
+```
+
+Find Duplicate files across disks:
+
+```
+dskalyzer -file-dupes
+```
+
+Find Active Sector duplicates but only under a folder:
+
+```
+dskalyzer -as-dupes -select "C:\Users\myname\LotsOfDisks\Operating Systems"
