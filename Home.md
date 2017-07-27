@@ -5,8 +5,10 @@ Welcome to the dskalyzer wiki!
 Ingest your disk collection, so dskalyzer can report on them:
 
 ```
-dskalyzer -ingest C:\Users\myname\LotsOfDisks
+dskalyzer -ingest "C:\Users\myname\LotsOfDisks"
 ```
+
+# Simple Reports
 
 Find Whole Disk duplicates:
 
@@ -25,6 +27,8 @@ Find Duplicate files across disks:
 ```
 dskalyzer -file-dupes
 ```
+
+## Limiting reports to subdirectories
 
 Find Active Sector duplicates but only under a folder:
 
